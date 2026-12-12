@@ -32,9 +32,6 @@ public class Coffee {
            } this.name=name;
        }
 
-
-
-
     public Builder size(String s) {
         size = s;
         return this;
